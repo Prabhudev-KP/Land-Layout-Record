@@ -1,0 +1,20 @@
+# Project state — 25 December 2026
+
+## Current gate
+
+Reference MVP v0.1.0, based on the source plan. 83 manually traced plot polygons; two 12×18 m, 23 9×15 m, 23 9×12 m and 35 irregular with unknown precise areas. Gross 267 guntas, excluded 54, net 213. Source-printed land-use totals reconcile to 21,549.50 m². The drawing is not GPS-registered and is not survey-grade. Public repo has redacted identifying fields; import the private JSON to view actual identifiers and source-specific history. Demo ownership statuses are fictional.
+
+| Milestone | Scope |
+|---|---|
+| Day 1 | Reference extraction, schema, trace, privacy boundary |
+| Day 2 | Main app, 2D Earth/layout, plot inspector |
+| Day 3 | Analytical dashboard, registry, local editing, CSV and print |
+| Day 4 | 3D Earth and schematic, local dataset/PDF attachment |
+| Day 5 | Build, tests, portable preview, GitHub and Notion handoff; deployment readiness |
+| Follow-on | Arbitrary document extraction, RAG, AI API, owner-data imports, GIS control points, secure shared DB |
+
+Data checks and production compilation verified locally. Browser test result is documented in `docs/TEST_EVIDENCE.md`. Do not mark international coverage, legal verification, automatic analysis or deployed hosting as complete.
+
+## Resume instruction
+
+Before modifying, read this file and `ARCHITECTURE.md`; inspect git status, run test/lint/build, then read current Notion task tracker. Changes belong in the repository, private documents do not. Update status only with evidence. Do not overwrite a user's local records during dataset refresh. Work in small validated commits.

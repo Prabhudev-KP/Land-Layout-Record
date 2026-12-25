@@ -1,0 +1,2921 @@
+{
+  "schemaVersion": 1,
+  "id": "reference-83",
+  "title": "83-site reference layout",
+  "location": {
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Private reference",
+    "taluk": "Withheld",
+    "hobli": "Withheld",
+    "village": "Withheld"
+  },
+  "private": false,
+  "source": "Redacted source-derived demonstration. Original scan not bundled.",
+  "geometryQuality": "Approximate hand-traced local schematic; not georeferenced or survey-certified. Rounded corners and road edges are simplified.",
+  "scale": "1:1000 (source drawing)",
+  "grossGuntas": 267,
+  "excludedGuntas": 54,
+  "netGuntas": 213,
+  "netSqM": 21549.5,
+  "landUse": [
+    {
+      "name": "Residential",
+      "area": 11760,
+      "percent": 54.57,
+      "kind": "plot"
+    },
+    {
+      "name": "Roads",
+      "area": 7419.49,
+      "percent": 34.43,
+      "kind": "road"
+    },
+    {
+      "name": "Park / buffer",
+      "area": 1292.97,
+      "percent": 6,
+      "kind": "park"
+    },
+    {
+      "name": "Civic amenities",
+      "area": 1077.04,
+      "percent": 5,
+      "kind": "civic"
+    }
+  ],
+  "surveys": [
+    {
+      "number": "Parcel A",
+      "gross": 47.5,
+      "excluded": 0.5,
+      "net": 47
+    },
+    {
+      "number": "Parcel B",
+      "gross": 46.5,
+      "excluded": 0.5,
+      "net": 46
+    },
+    {
+      "number": "Parcel C",
+      "gross": 75,
+      "excluded": 15,
+      "net": 60
+    },
+    {
+      "number": "Parcel D",
+      "gross": 98,
+      "excluded": 38,
+      "net": 60
+    }
+  ],
+  "approvalHistory": [
+    {
+      "date": "2012",
+      "title": "Land conversion referenced",
+      "detail": "Original conversion orders appear in source; official status is not independently verified."
+    },
+    {
+      "date": "2012",
+      "title": "Earlier layout approval cancelled",
+      "detail": "The source references a cancelled earlier approval."
+    },
+    {
+      "date": "2013",
+      "title": "Revised approval markings",
+      "detail": "Conditional approval markings appear; conditions and present validity require verification."
+    }
+  ],
+  "boundaryMeasurements": [
+    {
+      "name": "Northern frontage",
+      "length": 80.27
+    },
+    {
+      "name": "North-west diagonal",
+      "length": 153.85
+    },
+    {
+      "name": "Western lower boundary",
+      "length": 129.89
+    },
+    {
+      "name": "Eastern segment 1",
+      "length": 55.37
+    },
+    {
+      "name": "Eastern segment 2",
+      "length": 51.14
+    },
+    {
+      "name": "Eastern segment 3",
+      "length": 35.79
+    },
+    {
+      "name": "Eastern segment 4",
+      "length": 60.73
+    },
+    {
+      "name": "Southern diagonal",
+      "length": 101.2
+    }
+  ],
+  "viewBox": [
+    0,
+    0,
+    1200,
+    1100
+  ],
+  "boundary": [
+    [
+      750,
+      69
+    ],
+    [
+      1098,
+      54
+    ],
+    [
+      1043,
+      287
+    ],
+    [
+      1097,
+      502
+    ],
+    [
+      1135,
+      652
+    ],
+    [
+      1171,
+      913
+    ],
+    [
+      762,
+      1068
+    ],
+    [
+      757,
+      685
+    ],
+    [
+      195,
+      704
+    ],
+    [
+      102,
+      480
+    ],
+    [
+      752,
+      332
+    ]
+  ],
+  "features": [
+    {
+      "id": "park",
+      "name": "Park / buffer",
+      "kind": "park",
+      "polygon": [
+        [
+          102,
+          480
+        ],
+        [
+          211,
+          454
+        ],
+        [
+          302,
+          699
+        ],
+        [
+          195,
+          704
+        ]
+      ],
+      "areaSqM": 1292.97,
+      "detail": "Western park bordering the watercourse",
+      "width": null
+    },
+    {
+      "id": "civic",
+      "name": "Civic amenity",
+      "kind": "civic",
+      "polygon": [
+        [
+          761,
+          930
+        ],
+        [
+          952,
+          923
+        ],
+        [
+          953,
+          995
+        ],
+        [
+          762,
+          1068
+        ]
+      ],
+      "areaSqM": 1077.04,
+      "detail": "Designated civic amenity; exact use not specified",
+      "width": null
+    },
+    {
+      "id": "kharab-n",
+      "name": "Excluded land (15 guntas)",
+      "kind": "kharab",
+      "polygon": [
+        [
+          980,
+          66
+        ],
+        [
+          1098,
+          54
+        ],
+        [
+          1043,
+          287
+        ],
+        [
+          1097,
+          502
+        ],
+        [
+          988,
+          505
+        ]
+      ],
+      "areaSqM": 1517.57,
+      "detail": "Kharab excluded from net layout",
+      "width": null
+    },
+    {
+      "id": "kharab-s",
+      "name": "Excluded land (38 guntas)",
+      "kind": "kharab",
+      "polygon": [
+        [
+          988,
+          505
+        ],
+        [
+          1097,
+          502
+        ],
+        [
+          1135,
+          652
+        ],
+        [
+          1171,
+          913
+        ],
+        [
+          1006,
+          980
+        ]
+      ],
+      "areaSqM": 3844.51,
+      "detail": "Kharab excluded from net layout",
+      "width": null
+    },
+    {
+      "id": "kharab-w",
+      "name": "Excluded land (1 gunta)",
+      "kind": "kharab",
+      "polygon": [
+        [
+          102,
+          480
+        ],
+        [
+          115,
+          477
+        ],
+        [
+          207,
+          704
+        ],
+        [
+          195,
+          704
+        ]
+      ],
+      "areaSqM": 101.17,
+      "detail": "Combined two half-gunta entries; schematic strip",
+      "width": null
+    },
+    {
+      "id": "water",
+      "name": "Watercourse",
+      "kind": "water",
+      "polygon": [
+        [
+          11,
+          364
+        ],
+        [
+          33,
+          358
+        ],
+        [
+          258,
+          875
+        ],
+        [
+          237,
+          884
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "Halla, adjacent to western park",
+      "width": null
+    },
+    {
+      "id": "road-main",
+      "name": "Main internal road",
+      "kind": "road",
+      "polygon": [
+        [
+          929,
+          68
+        ],
+        [
+          980,
+          66
+        ],
+        [
+          1006,
+          980
+        ],
+        [
+          953,
+          995
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "12 m main road",
+      "width": 12
+    },
+    {
+      "id": "road-ext",
+      "name": "Northern connecting road",
+      "kind": "road",
+      "polygon": [
+        [
+          659,
+          31
+        ],
+        [
+          1147,
+          6
+        ],
+        [
+          1149,
+          61
+        ],
+        [
+          658,
+          79
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "Existing 8 m; proposed 12 m widening",
+      "width": 12
+    },
+    {
+      "id": "road-a",
+      "name": "Road A",
+      "kind": "road",
+      "polygon": [
+        [
+          750,
+          197
+        ],
+        [
+          930,
+          191
+        ],
+        [
+          932,
+          232
+        ],
+        [
+          791,
+          235
+        ],
+        [
+          791,
+          331
+        ],
+        [
+          750,
+          333
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road",
+      "width": 9
+    },
+    {
+      "id": "road-b",
+      "name": "Road B",
+      "kind": "road",
+      "polygon": [
+        [
+          752,
+          334
+        ],
+        [
+          791,
+          327
+        ],
+        [
+          791,
+          592
+        ],
+        [
+          753,
+          593
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road",
+      "width": 9
+    },
+    {
+      "id": "road-c",
+      "name": "Road C",
+      "kind": "road",
+      "polygon": [
+        [
+          584,
+          376
+        ],
+        [
+          624,
+          364
+        ],
+        [
+          624,
+          593
+        ],
+        [
+          584,
+          596
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road",
+      "width": 9
+    },
+    {
+      "id": "road-d",
+      "name": "Road D",
+      "kind": "road",
+      "polygon": [
+        [
+          415,
+          414
+        ],
+        [
+          454,
+          407
+        ],
+        [
+          454,
+          600
+        ],
+        [
+          415,
+          602
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road",
+      "width": 9
+    },
+    {
+      "id": "road-e",
+      "name": "Road E",
+      "kind": "road",
+      "polygon": [
+        [
+          211,
+          454
+        ],
+        [
+          252,
+          449
+        ],
+        [
+          346,
+          699
+        ],
+        [
+          302,
+          699
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road adjacent to park",
+      "width": 9
+    },
+    {
+      "id": "road-cross",
+      "name": "Cross road",
+      "kind": "road",
+      "polygon": [
+        [
+          321,
+          606
+        ],
+        [
+          939,
+          588
+        ],
+        [
+          942,
+          626
+        ],
+        [
+          330,
+          647
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m connecting road",
+      "width": 9
+    },
+    {
+      "id": "road-f",
+      "name": "Road F",
+      "kind": "road",
+      "polygon": [
+        [
+          757,
+          735
+        ],
+        [
+          943,
+          731
+        ],
+        [
+          947,
+          769
+        ],
+        [
+          758,
+          776
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road",
+      "width": 9
+    },
+    {
+      "id": "road-g",
+      "name": "Road G",
+      "kind": "road",
+      "polygon": [
+        [
+          758,
+          892
+        ],
+        [
+          948,
+          886
+        ],
+        [
+          952,
+          923
+        ],
+        [
+          761,
+          930
+        ]
+      ],
+      "areaSqM": null,
+      "detail": "9 m road",
+      "width": 9
+    }
+  ],
+  "plots": [
+    {
+      "id": 1,
+      "block": "A",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "North",
+      "polygon": [
+        [
+          750,
+          75
+        ],
+        [
+          788,
+          74
+        ],
+        [
+          788,
+          144
+        ],
+        [
+          750,
+          145
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "block": "A",
+      "category": "12 \u00d7 18 m",
+      "dimensions": [
+        12,
+        18
+      ],
+      "areaSqM": 216,
+      "frontage": "North",
+      "polygon": [
+        [
+          788,
+          74
+        ],
+        [
+          840,
+          72
+        ],
+        [
+          840,
+          142
+        ],
+        [
+          788,
+          144
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "block": "A",
+      "category": "12 \u00d7 18 m",
+      "dimensions": [
+        12,
+        18
+      ],
+      "areaSqM": 216,
+      "frontage": "North",
+      "polygon": [
+        [
+          840,
+          72
+        ],
+        [
+          891,
+          70
+        ],
+        [
+          891,
+          141
+        ],
+        [
+          840,
+          142
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "block": "A",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "North",
+      "polygon": [
+        [
+          891,
+          70
+        ],
+        [
+          929,
+          70
+        ],
+        [
+          929,
+          140
+        ],
+        [
+          891,
+          141
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "block": "A",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "South",
+      "polygon": [
+        [
+          896,
+          141
+        ],
+        [
+          930,
+          140
+        ],
+        [
+          930,
+          191
+        ],
+        [
+          896,
+          193
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "block": "A",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          858,
+          142
+        ],
+        [
+          896,
+          141
+        ],
+        [
+          896,
+          193
+        ],
+        [
+          858,
+          194
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "block": "A",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          820,
+          143
+        ],
+        [
+          858,
+          142
+        ],
+        [
+          858,
+          194
+        ],
+        [
+          820,
+          195
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "block": "A",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          782,
+          144
+        ],
+        [
+          820,
+          143
+        ],
+        [
+          820,
+          195
+        ],
+        [
+          782,
+          196
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "block": "A",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "South",
+      "polygon": [
+        [
+          750,
+          145
+        ],
+        [
+          782,
+          144
+        ],
+        [
+          782,
+          196
+        ],
+        [
+          750,
+          197
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          233
+        ],
+        [
+          932,
+          232
+        ],
+        [
+          933,
+          278
+        ],
+        [
+          856,
+          279
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          279
+        ],
+        [
+          933,
+          278
+        ],
+        [
+          934,
+          330
+        ],
+        [
+          856,
+          331
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          331
+        ],
+        [
+          934,
+          330
+        ],
+        [
+          935,
+          382
+        ],
+        [
+          856,
+          383
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          383
+        ],
+        [
+          935,
+          382
+        ],
+        [
+          936,
+          434
+        ],
+        [
+          856,
+          435
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          435
+        ],
+        [
+          936,
+          434
+        ],
+        [
+          937,
+          486
+        ],
+        [
+          856,
+          487
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          487
+        ],
+        [
+          937,
+          486
+        ],
+        [
+          938,
+          539
+        ],
+        [
+          856,
+          540
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          856,
+          540
+        ],
+        [
+          938,
+          539
+        ],
+        [
+          939,
+          588
+        ],
+        [
+          856,
+          589
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          549
+        ],
+        [
+          856,
+          548
+        ],
+        [
+          856,
+          589
+        ],
+        [
+          791,
+          592
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          510
+        ],
+        [
+          856,
+          509
+        ],
+        [
+          856,
+          548
+        ],
+        [
+          791,
+          549
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          471
+        ],
+        [
+          856,
+          470
+        ],
+        [
+          856,
+          509
+        ],
+        [
+          791,
+          510
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          432
+        ],
+        [
+          856,
+          431
+        ],
+        [
+          856,
+          470
+        ],
+        [
+          791,
+          471
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          393
+        ],
+        [
+          856,
+          392
+        ],
+        [
+          856,
+          431
+        ],
+        [
+          791,
+          432
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          354
+        ],
+        [
+          856,
+          353
+        ],
+        [
+          856,
+          392
+        ],
+        [
+          791,
+          393
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          316
+        ],
+        [
+          856,
+          315
+        ],
+        [
+          856,
+          353
+        ],
+        [
+          791,
+          354
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "block": "B",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          277
+        ],
+        [
+          856,
+          276
+        ],
+        [
+          856,
+          315
+        ],
+        [
+          791,
+          316
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "block": "B",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          791,
+          235
+        ],
+        [
+          856,
+          233
+        ],
+        [
+          856,
+          276
+        ],
+        [
+          791,
+          277
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "block": "C",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          688,
+          349
+        ],
+        [
+          752,
+          334
+        ],
+        [
+          752,
+          396
+        ],
+        [
+          688,
+          396
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          688,
+          396
+        ],
+        [
+          752,
+          396
+        ],
+        [
+          752,
+          435
+        ],
+        [
+          688,
+          435
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          688,
+          435
+        ],
+        [
+          752,
+          435
+        ],
+        [
+          752,
+          474
+        ],
+        [
+          688,
+          474
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          688,
+          474
+        ],
+        [
+          752,
+          474
+        ],
+        [
+          752,
+          513
+        ],
+        [
+          688,
+          513
+        ]
+      ]
+    },
+    {
+      "id": 30,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          688,
+          513
+        ],
+        [
+          752,
+          513
+        ],
+        [
+          752,
+          551
+        ],
+        [
+          688,
+          552
+        ]
+      ]
+    },
+    {
+      "id": 31,
+      "block": "C",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          688,
+          552
+        ],
+        [
+          752,
+          551
+        ],
+        [
+          752,
+          589
+        ],
+        [
+          688,
+          592
+        ]
+      ]
+    },
+    {
+      "id": 32,
+      "block": "C",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          624,
+          552
+        ],
+        [
+          688,
+          552
+        ],
+        [
+          688,
+          592
+        ],
+        [
+          624,
+          593
+        ]
+      ]
+    },
+    {
+      "id": 33,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          624,
+          513
+        ],
+        [
+          688,
+          513
+        ],
+        [
+          688,
+          552
+        ],
+        [
+          624,
+          552
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          624,
+          474
+        ],
+        [
+          688,
+          474
+        ],
+        [
+          688,
+          513
+        ],
+        [
+          624,
+          513
+        ]
+      ]
+    },
+    {
+      "id": 35,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          624,
+          435
+        ],
+        [
+          688,
+          435
+        ],
+        [
+          688,
+          474
+        ],
+        [
+          624,
+          474
+        ]
+      ]
+    },
+    {
+      "id": 36,
+      "block": "C",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          624,
+          396
+        ],
+        [
+          688,
+          396
+        ],
+        [
+          688,
+          435
+        ],
+        [
+          624,
+          435
+        ]
+      ]
+    },
+    {
+      "id": 37,
+      "block": "C",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          624,
+          364
+        ],
+        [
+          688,
+          349
+        ],
+        [
+          688,
+          396
+        ],
+        [
+          624,
+          396
+        ]
+      ]
+    },
+    {
+      "id": 38,
+      "block": "D",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          519,
+          391
+        ],
+        [
+          584,
+          376
+        ],
+        [
+          584,
+          434
+        ],
+        [
+          519,
+          435
+        ]
+      ]
+    },
+    {
+      "id": 39,
+      "block": "D",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          519,
+          435
+        ],
+        [
+          584,
+          434
+        ],
+        [
+          584,
+          473
+        ],
+        [
+          519,
+          474
+        ]
+      ]
+    },
+    {
+      "id": 40,
+      "block": "D",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          519,
+          474
+        ],
+        [
+          584,
+          473
+        ],
+        [
+          584,
+          512
+        ],
+        [
+          519,
+          513
+        ]
+      ]
+    },
+    {
+      "id": 41,
+      "block": "D",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "East",
+      "polygon": [
+        [
+          519,
+          513
+        ],
+        [
+          584,
+          512
+        ],
+        [
+          584,
+          550
+        ],
+        [
+          519,
+          551
+        ]
+      ]
+    },
+    {
+      "id": 42,
+      "block": "D",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          519,
+          551
+        ],
+        [
+          584,
+          550
+        ],
+        [
+          584,
+          596
+        ],
+        [
+          519,
+          598
+        ]
+      ]
+    },
+    {
+      "id": 43,
+      "block": "D",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          454,
+          551
+        ],
+        [
+          519,
+          551
+        ],
+        [
+          519,
+          598
+        ],
+        [
+          454,
+          600
+        ]
+      ]
+    },
+    {
+      "id": 44,
+      "block": "D",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          454,
+          513
+        ],
+        [
+          519,
+          513
+        ],
+        [
+          519,
+          551
+        ],
+        [
+          454,
+          551
+        ]
+      ]
+    },
+    {
+      "id": 45,
+      "block": "D",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          454,
+          474
+        ],
+        [
+          519,
+          474
+        ],
+        [
+          519,
+          513
+        ],
+        [
+          454,
+          513
+        ]
+      ]
+    },
+    {
+      "id": 46,
+      "block": "D",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "West",
+      "polygon": [
+        [
+          454,
+          435
+        ],
+        [
+          519,
+          435
+        ],
+        [
+          519,
+          474
+        ],
+        [
+          454,
+          474
+        ]
+      ]
+    },
+    {
+      "id": 47,
+      "block": "D",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          454,
+          407
+        ],
+        [
+          519,
+          391
+        ],
+        [
+          519,
+          435
+        ],
+        [
+          454,
+          435
+        ]
+      ]
+    },
+    {
+      "id": 48,
+      "block": "E",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          364,
+          421
+        ],
+        [
+          415,
+          414
+        ],
+        [
+          415,
+          474
+        ],
+        [
+          364,
+          475
+        ]
+      ]
+    },
+    {
+      "id": 49,
+      "block": "E",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "East",
+      "polygon": [
+        [
+          364,
+          475
+        ],
+        [
+          415,
+          474
+        ],
+        [
+          415,
+          515
+        ],
+        [
+          364,
+          516
+        ]
+      ]
+    },
+    {
+      "id": 50,
+      "block": "E",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "East",
+      "polygon": [
+        [
+          364,
+          516
+        ],
+        [
+          415,
+          515
+        ],
+        [
+          415,
+          558
+        ],
+        [
+          364,
+          559
+        ]
+      ]
+    },
+    {
+      "id": 51,
+      "block": "E",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "East",
+      "polygon": [
+        [
+          364,
+          559
+        ],
+        [
+          415,
+          558
+        ],
+        [
+          415,
+          602
+        ],
+        [
+          364,
+          605
+        ]
+      ]
+    },
+    {
+      "id": 52,
+      "block": "E",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          305,
+          565
+        ],
+        [
+          364,
+          559
+        ],
+        [
+          364,
+          605
+        ],
+        [
+          321,
+          606
+        ]
+      ]
+    },
+    {
+      "id": 53,
+      "block": "E",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          289,
+          526
+        ],
+        [
+          364,
+          516
+        ],
+        [
+          364,
+          559
+        ],
+        [
+          305,
+          565
+        ]
+      ]
+    },
+    {
+      "id": 54,
+      "block": "E",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          272,
+          485
+        ],
+        [
+          364,
+          475
+        ],
+        [
+          364,
+          516
+        ],
+        [
+          289,
+          526
+        ]
+      ]
+    },
+    {
+      "id": 55,
+      "block": "E",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "West",
+      "polygon": [
+        [
+          252,
+          449
+        ],
+        [
+          364,
+          421
+        ],
+        [
+          364,
+          475
+        ],
+        [
+          272,
+          485
+        ]
+      ]
+    },
+    {
+      "id": 56,
+      "block": "F",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "North",
+      "polygon": [
+        [
+          330,
+          647.0
+        ],
+        [
+          392,
+          644.9
+        ],
+        [
+          392,
+          697.0
+        ],
+        [
+          346,
+          699.0
+        ]
+      ]
+    },
+    {
+      "id": 57,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          392,
+          644.9
+        ],
+        [
+          432,
+          643.5
+        ],
+        [
+          432,
+          695.7
+        ],
+        [
+          392,
+          697.0
+        ]
+      ]
+    },
+    {
+      "id": 58,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          432,
+          643.5
+        ],
+        [
+          471,
+          642.2
+        ],
+        [
+          471,
+          694.4
+        ],
+        [
+          432,
+          695.7
+        ]
+      ]
+    },
+    {
+      "id": 59,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          471,
+          642.2
+        ],
+        [
+          509,
+          640.9
+        ],
+        [
+          509,
+          693.2
+        ],
+        [
+          471,
+          694.4
+        ]
+      ]
+    },
+    {
+      "id": 60,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          509,
+          640.9
+        ],
+        [
+          547,
+          639.6
+        ],
+        [
+          547,
+          691.9
+        ],
+        [
+          509,
+          693.2
+        ]
+      ]
+    },
+    {
+      "id": 61,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          547,
+          639.6
+        ],
+        [
+          585,
+          638.2
+        ],
+        [
+          585,
+          690.7
+        ],
+        [
+          547,
+          691.9
+        ]
+      ]
+    },
+    {
+      "id": 62,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          585,
+          638.2
+        ],
+        [
+          624,
+          636.9
+        ],
+        [
+          624,
+          689.4
+        ],
+        [
+          585,
+          690.7
+        ]
+      ]
+    },
+    {
+      "id": 63,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          624,
+          636.9
+        ],
+        [
+          662,
+          635.6
+        ],
+        [
+          662,
+          688.2
+        ],
+        [
+          624,
+          689.4
+        ]
+      ]
+    },
+    {
+      "id": 64,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          662,
+          635.6
+        ],
+        [
+          701,
+          634.3
+        ],
+        [
+          701,
+          686.9
+        ],
+        [
+          662,
+          688.2
+        ]
+      ]
+    },
+    {
+      "id": 65,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          701,
+          634.3
+        ],
+        [
+          739,
+          633.0
+        ],
+        [
+          739,
+          685.6
+        ],
+        [
+          701,
+          686.9
+        ]
+      ]
+    },
+    {
+      "id": 66,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          739,
+          633.0
+        ],
+        [
+          777,
+          631.7
+        ],
+        [
+          777,
+          684.4
+        ],
+        [
+          739,
+          685.6
+        ]
+      ]
+    },
+    {
+      "id": 67,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          777,
+          631.7
+        ],
+        [
+          816,
+          630.3
+        ],
+        [
+          816,
+          683.1
+        ],
+        [
+          777,
+          684.4
+        ]
+      ]
+    },
+    {
+      "id": 68,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          816,
+          630.3
+        ],
+        [
+          854,
+          629.0
+        ],
+        [
+          854,
+          681.9
+        ],
+        [
+          816,
+          683.1
+        ]
+      ]
+    },
+    {
+      "id": 69,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "North",
+      "polygon": [
+        [
+          854,
+          629.0
+        ],
+        [
+          893,
+          627.7
+        ],
+        [
+          893,
+          680.6
+        ],
+        [
+          854,
+          681.9
+        ]
+      ]
+    },
+    {
+      "id": 70,
+      "block": "F",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "North",
+      "polygon": [
+        [
+          893,
+          627.7
+        ],
+        [
+          942,
+          626.0
+        ],
+        [
+          942,
+          679.0
+        ],
+        [
+          893,
+          680.6
+        ]
+      ]
+    },
+    {
+      "id": 71,
+      "block": "F",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "South",
+      "polygon": [
+        [
+          904,
+          681
+        ],
+        [
+          943,
+          680
+        ],
+        [
+          943,
+          731
+        ],
+        [
+          904,
+          732
+        ]
+      ]
+    },
+    {
+      "id": 72,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          867,
+          682
+        ],
+        [
+          904,
+          681
+        ],
+        [
+          904,
+          732
+        ],
+        [
+          867,
+          733
+        ]
+      ]
+    },
+    {
+      "id": 73,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          830,
+          683
+        ],
+        [
+          867,
+          682
+        ],
+        [
+          867,
+          733
+        ],
+        [
+          830,
+          733
+        ]
+      ]
+    },
+    {
+      "id": 74,
+      "block": "F",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          793,
+          684
+        ],
+        [
+          830,
+          683
+        ],
+        [
+          830,
+          733
+        ],
+        [
+          793,
+          734
+        ]
+      ]
+    },
+    {
+      "id": 75,
+      "block": "F",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "South",
+      "polygon": [
+        [
+          757,
+          685
+        ],
+        [
+          793,
+          684
+        ],
+        [
+          793,
+          734
+        ],
+        [
+          757,
+          735
+        ]
+      ]
+    },
+    {
+      "id": 76,
+      "block": "G",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "North",
+      "polygon": [
+        [
+          758,
+          776
+        ],
+        [
+          802,
+          775
+        ],
+        [
+          802,
+          838
+        ],
+        [
+          758,
+          839
+        ]
+      ]
+    },
+    {
+      "id": 77,
+      "block": "G",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "North",
+      "polygon": [
+        [
+          802,
+          775
+        ],
+        [
+          850,
+          773
+        ],
+        [
+          850,
+          837
+        ],
+        [
+          802,
+          838
+        ]
+      ]
+    },
+    {
+      "id": 78,
+      "block": "G",
+      "category": "9 \u00d7 15 m",
+      "dimensions": [
+        9,
+        15
+      ],
+      "areaSqM": 135,
+      "frontage": "North",
+      "polygon": [
+        [
+          850,
+          773
+        ],
+        [
+          897,
+          771
+        ],
+        [
+          897,
+          836
+        ],
+        [
+          850,
+          837
+        ]
+      ]
+    },
+    {
+      "id": 79,
+      "block": "G",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "North",
+      "polygon": [
+        [
+          897,
+          771
+        ],
+        [
+          947,
+          769
+        ],
+        [
+          947,
+          834
+        ],
+        [
+          897,
+          836
+        ]
+      ]
+    },
+    {
+      "id": 80,
+      "block": "G",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "South",
+      "polygon": [
+        [
+          897,
+          836
+        ],
+        [
+          948,
+          834
+        ],
+        [
+          948,
+          886
+        ],
+        [
+          897,
+          887
+        ]
+      ]
+    },
+    {
+      "id": 81,
+      "block": "G",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          850,
+          837
+        ],
+        [
+          897,
+          836
+        ],
+        [
+          897,
+          887
+        ],
+        [
+          850,
+          888
+        ]
+      ]
+    },
+    {
+      "id": 82,
+      "block": "G",
+      "category": "9 \u00d7 12 m",
+      "dimensions": [
+        9,
+        12
+      ],
+      "areaSqM": 108,
+      "frontage": "South",
+      "polygon": [
+        [
+          802,
+          838
+        ],
+        [
+          850,
+          837
+        ],
+        [
+          850,
+          888
+        ],
+        [
+          802,
+          890
+        ]
+      ]
+    },
+    {
+      "id": 83,
+      "block": "G",
+      "category": "Irregular",
+      "dimensions": null,
+      "areaSqM": null,
+      "frontage": "South",
+      "polygon": [
+        [
+          758,
+          839
+        ],
+        [
+          802,
+          838
+        ],
+        [
+          802,
+          890
+        ],
+        [
+          758,
+          892
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Printed areas are authoritative for this report; polygon dimensions are not survey measurements.",
+    "35 black-dot-marked irregular plots have no exact individual area in the supplied record.",
+    "No owner names, sale status or actual disputes are established by the plan.",
+    "No GPS coordinates or certified georeferencing were supplied.",
+    "Dashed extensions and widening are planned, not verified as built."
+  ]
+}

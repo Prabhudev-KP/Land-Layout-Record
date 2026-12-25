@@ -1,0 +1,3 @@
+# Land Layout Record — contributor instructions
+
+Read `docs/PROJECT_STATE.md` and `docs/ARCHITECTURE.md` before changing anything. Work in tested increments and record decisions/checkpoints. Keep original PDFs, actual survey numbers, personal data, credentials and private imports out of this public repository. Report fictional versus user-reported statuses explicitly; never infer owners, disputes, exact irregular areas or georeferenced parcel boundaries. Do not claim browser/deployment tests without evidence. Run `npm test`, `npm run lint`, `npm run build`, and the browser suite when a browser is available. Prioritize the reference 83-site visualizer before expanding extraction. Preserve the app's privacy toggles and 2D fallback.

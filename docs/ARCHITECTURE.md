@@ -1,0 +1,27 @@
+# Architecture — v0.1.0
+
+```mermaid
+flowchart TD
+  A[India-focused Earth overview] --> B[Load reference dataset]
+  A --> C[Import schema-v1 JSON]
+  A --> D[Attach original local PDF for reference]
+  B --> E[Validated layout model]
+  C --> E
+  E --> F[Interactive 2D plot polygons]
+  E --> G[Three.js 3D schematic]
+  E --> H[Analytical report]
+  E --> I[Plot registry]
+  F --> J[Selected plot and editable record]
+  G --> J
+  I --> J
+  J --> K[Browser localStorage]
+  I --> L[CSV export]
+  H --> M[Printable report]
+  K --> I
+```
+
+Next.js/React/TypeScript static export; Three.js Earth and extruded local geometry; conventional SVG interactive vector plan; local Canvas world-map texture using Natural Earth via world-atlas. No map API key, no backend, no telemetry or uploads. Source PDF is a temporary object URL. The imported dataset and plot records persist in localStorage (not encrypted; use only trusted browsers). Display/export owner toggle is not access control. Geometry is local drawing coordinates, not WGS84.
+
+## Next phase (not implemented)
+
+PDF text extraction/OCR, source page citations, rule-based table parsing, digitization candidate review, validated JSON generation, optional RAG/AI reports triggered by the user, ownership spreadsheet import. Add Postgres/PostGIS with auth and access control then reliable georeferencing when survey control points are provided. Use actual source data only in private storage.
