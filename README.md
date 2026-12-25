@@ -1,17 +1,17 @@
 # Land Layout Record
 
-An India-first land-layout workspace. Release **v0.1.0** is an offline-capable reference MVP, focused on the original 83-site layout rather than universal PDF extraction.
+An India-first land-layout workspace. Release **v0.3.1** is an offline-capable reference MVP, focused on the original 83-site layout rather than universal PDF extraction.
 
 ## Run locally
 
-Node.js 22+ recommended.
+Node.js 22+ required.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open `http://localhost:3000`. For a production preview, run `npm run build` and `python -m http.server 8080 --directory out`, then open `http://localhost:8080`.
+Open `http://127.0.0.1:3000`. Or run `start-windows.bat` / `bash start-linux.sh`. For a production preview, run `npm run build` and `npm run preview`, then open `http://127.0.0.1:8080`. The full release ZIP includes a prebuilt preview. See the [deployment and release runbook](docs/DEPLOYMENT.md) for Cloudflare settings, build scripts, packaging and live version verification.
 
 ## Working scope
 

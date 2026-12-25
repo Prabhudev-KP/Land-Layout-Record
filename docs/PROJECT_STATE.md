@@ -24,3 +24,6 @@ User confirmed original version deployed on Cloudflare Workers. The separate sam
 
 ## v0.3 checkpoint — expanded test register and status taxonomy
 User confirmed v0.2 live Cloudflare rollout and ownership import working. Requested Available, Sold, Resale, Blocked/Booked, Not for Sale. Distinct colors and labels cover both 2D and 3D, registry and CSV. The complete 83-row sample now includes source-derived plot metadata; import validates metadata without changing geometry, preserves unknown areas, and applies ownership details only. Legacy ambiguous real market statuses are retained for review, not reclassified as sales. Further PDF/OCR work is the next milestone after this checkpoint.
+
+## v0.3.1 — release workflow repair
+Public v0.3 was observed at the Workers URL on 25 December 2026 before this repair. Patch scope is packaging, startup, build and deployment traceability; plot data and storage behavior remain unchanged. Workers Builds remains the production deployment owner, with GitHub Actions as validation and ZIP artifact producer. See DEPLOYMENT.md. Do not mark v0.3.1 deployed until its live version and commit are verified.

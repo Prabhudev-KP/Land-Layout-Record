@@ -31,3 +31,6 @@ CSV is parsed independently of the layout JSON, validated against active plot ID
 
 ### v0.3 market statuses and metadata reconciliation
 Five market statuses plus a neutral unassigned display for missing or ambiguous records. A legacy migration preserves owner/notes and prior status; real Owned and Disputed need review. Optional source fields in CSV (block, category, area_m2, dimensions_m, frontage, geometry, polygon_local) are checked against the active layout and reject inconsistencies. No CSV ownership import edits source geometry or dimensions.
+
+### v0.3.1 delivery
+Source → locked dependencies → tests/type-check → Next static export → public fixture/build verification → Workers static assets. GitHub CI also checks Chromium and packages reviewed source plus static output. Version metadata is generated from package.json and CI commit; no backend or credentials are embedded.

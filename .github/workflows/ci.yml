@@ -1,9 +1,11 @@
-name: Reference MVP checks
+name: Verify and package release
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -17,5 +19,46 @@ jobs:
       - run: npm test
       - run: npm run lint
       - run: npm run build
+      - run: npm run verify:build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - run: npm run deploy:dry-run
+      - run: npm run release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: land-layout-record-release
+          path: release/*
+          if-no-files-found: error
+  windows-source:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npm run verify:build
+      - run: npm run release
+      - name: Smoke test Windows launcher from extracted release
+        shell: pwsh
+        run: |
+          Expand-Archive -Path (Get-ChildItem release/*.zip).FullName -DestinationPath smoke
+          $folder = (Get-ChildItem smoke -Directory | Select-Object -First 1).FullName
+          $env:PORT = '8099'
+          $process = Start-Process cmd.exe -ArgumentList '/c','start-windows.bat' -WorkingDirectory $folder -PassThru
+          try {
+            $ok = $false
+            for ($i=0; $i -lt 20; $i++) {
+              try {
+                $meta = Invoke-RestMethod http://127.0.0.1:8099/version.json
+                if ($meta.version -eq (Get-Content "$folder/package.json" | ConvertFrom-Json).version) { $ok = $true; break }
+              } catch {}
+              Start-Sleep -Seconds 1
+            }
+            if (-not $ok) { throw 'Windows release launcher did not serve expected version' }
+          } finally {
+            taskkill /PID $process.Id /T /F
+          }

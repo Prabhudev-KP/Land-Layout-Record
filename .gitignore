@@ -15,3 +15,6 @@ playwright-report/
 .DS_Store
 
 !public/sample-plot-records.csv
+release/
+.wrangler/
+.dev.vars*

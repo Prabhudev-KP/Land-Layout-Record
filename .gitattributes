@@ -1,0 +1,5 @@
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+data/reference.json text eol=lf
+public/sample-plot-records.csv -text

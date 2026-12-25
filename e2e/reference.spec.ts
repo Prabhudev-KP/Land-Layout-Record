@@ -47,3 +47,14 @@ test('ownership document upload maps all 83 sites, preserves geometry, supports 
  await expect(page.getByRole('status')).toContainText('more than once');
  await expect(page.getByPlaceholder('No owner recorded')).toHaveValue('Fictional Owner 001');
 });
+
+test('release metadata matches footer and public sample remains available', async({page,request})=>{
+ const metaResponse=await request.get('/version.json');
+ expect(metaResponse.ok()).toBeTruthy();
+ const meta=await metaResponse.json();
+ await page.goto('/');
+ await expect(page.locator('footer')).toContainText('v'+meta.version);
+ await expect(page.locator('footer')).toContainText(meta.commit?.slice(0,12)||'local');
+ const csv=await request.get('/sample-plot-records.csv');
+ expect(csv.ok()).toBeTruthy();
+});
