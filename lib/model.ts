@@ -10,18 +10,34 @@ export type LandDataset = {
   boundaryMeasurements:{name:string;length:number}[];
   viewBox:[number,number,number,number];boundary:Point[];features:Feature[];plots:Plot[];notes:string[]
 }
-export const statuses=['Unknown','Available','Owned','Reserved','Disputed'] as const;
-export type Status=typeof statuses[number];
-export type PlotRecord={status:Status;owner:string;notes:string;updatedAt:string;synthetic:boolean;sourceFile?:string};
+export const statuses=['Available','Sold','Resale','Blocked/Booked','Not for Sale'] as const;
+export type Status=typeof statuses[number] | 'Not specified';
+export const allStatuses:readonly Status[]=[...statuses,'Not specified'];
+export type PlotRecord={status:Status;owner:string;notes:string;updatedAt:string;synthetic:boolean;sourceFile?:string;legacyStatus?:string};
 export type Records=Record<number,PlotRecord>;
-export const statusColors:Record<Status,string>={Unknown:'#8b98a6',Available:'#45c59b',Owned:'#4299eb',Reserved:'#f6c66d',Disputed:'#eb827e'};
+export const statusColors:Record<Status,string>={Available:'#36b779',Sold:'#e36a69',Resale:'#478ed8','Blocked/Booked':'#e7b43c','Not for Sale':'#7863a7','Not specified':'#9ba5ae'};
 export const landColors:Record<string,string>={plot:'#dabe74',road:'#334459',park:'#548e6d',civic:'#c18ba5',kharab:'#778396',water:'#61a8db'};
 export const fmt=(x:number,d=2)=>x.toLocaleString('en-IN',{maximumFractionDigits:d});
 export const sqmToFt=(m:number)=>m*10.76391041671;
 export const guntas=(g:number)=>`${Math.floor(g/40)}a ${g%40}g`;
 export const centroid=(polygon:Point[]):Point=>[polygon.reduce((a,p)=>a+p[0],0)/polygon.length,polygon.reduce((a,p)=>a+p[1],0)/polygon.length];
-export function demoRecords(plots:Plot[]):Records{ return Object.fromEntries(plots.map(p=>{const st:Status=p.id%13===0?'Disputed':p.id%7===0?'Reserved':p.id%3===0?'Available':p.id%5===0?'Unknown':'Owned';return [p.id,{status:st,owner:st==='Owned'?`Demo Owner ${String(p.id).padStart(2,'0')}`:'',notes:'Fictional demo status; not a property claim.',updatedAt:'',synthetic:true}]}));}
-export function emptyRecord():PlotRecord{return {status:'Unknown',owner:'',notes:'',updatedAt:'',synthetic:false}}
+export function demoRecords(plots:Plot[]):Records{ return Object.fromEntries(plots.map(p=>{const st:Status=statuses[(p.id-1)%statuses.length];return [p.id,{status:st,owner:['Sold','Resale','Blocked/Booked'].includes(st)?`Demo Owner ${String(p.id).padStart(2,'0')}`:'',notes:'Fictional demo status; not a property claim.',updatedAt:'',synthetic:true}]}));}
+export function emptyRecord():PlotRecord{return {status:'Not specified',owner:'',notes:'',updatedAt:'',synthetic:false}}
+/** Keep legacy records and migrate only semantically compatible categories. */
+export function migrateRecords(raw:unknown):Records{
+ if(!raw||typeof raw!=='object'||Array.isArray(raw))return {};
+ const records:Records={};
+ for(const [id,value] of Object.entries(raw)){
+  if(!/^\d+$/.test(id)||!Number.isSafeInteger(Number(id))||!value||typeof value!=='object')continue;
+  const r=value as Record<string,unknown>;const prior=typeof r.status==='string'?r.status:'';
+  let status:Status=allStatuses.includes(prior as Status)?prior as Status:'Not specified';
+  if(prior==='Reserved')status='Blocked/Booked';
+  if(prior==='Owned'&&r.synthetic===true)status='Sold';
+  if(prior==='Disputed'&&r.synthetic===true)status='Not for Sale';
+  records[Number(id)]={status,owner:typeof r.owner==='string'?r.owner:'',notes:typeof r.notes==='string'?r.notes:'',updatedAt:typeof r.updatedAt==='string'?r.updatedAt:'',synthetic:r.synthetic===true,sourceFile:typeof r.sourceFile==='string'?r.sourceFile:undefined,legacyStatus:status!==prior?prior||undefined:typeof r.legacyStatus==='string'?r.legacyStatus:undefined};
+ }
+ return records;
+}
 const isFinitePoint=(v:unknown)=>Array.isArray(v)&&v.length===2&&v.every(n=>typeof n==='number'&&Number.isFinite(n)&&Math.abs(n)<1e7);
 export function validateDataset(raw:unknown):LandDataset{
  if(!raw||typeof raw!=='object')throw Error('Invalid dataset');const d=raw as LandDataset;

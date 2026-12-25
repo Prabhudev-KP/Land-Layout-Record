@@ -28,3 +28,6 @@ PDF text extraction/OCR, source page citations, rule-based table parsing, digiti
 
 ### v0.2 ownership register
 CSV is parsed independently of the layout JSON, validated against active plot IDs, reviewed and explicitly applied to matching records only. Record basis and source filename stay with the local record. Existing unmatched sites remain unchanged. User-supplied claims are unverified; demo status is explicitly fictional. Browser storage is local, not shared.
+
+### v0.3 market statuses and metadata reconciliation
+Five market statuses plus a neutral unassigned display for missing or ambiguous records. A legacy migration preserves owner/notes and prior status; real Owned and Disputed need review. Optional source fields in CSV (block, category, area_m2, dimensions_m, frontage, geometry, polygon_local) are checked against the active layout and reject inconsistencies. No CSV ownership import edits source geometry or dimensions.

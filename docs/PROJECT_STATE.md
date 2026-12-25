@@ -21,3 +21,6 @@ Before modifying, read this file and `ARCHITECTURE.md`; inspect git status, run 
 
 ## v0.2 checkpoint — plot register import
 User confirmed original version deployed on Cloudflare Workers. The separate sample CSV covers all 83 sites; local CSV parsing, preview/confirmation, merge by site ID, imported provenance, status colors, ownership visibility, and local persistence implemented. Reject duplicates/foreign IDs/invalid status without altering records. Only fictional sample is public. Actual Cloudflare release status is separate from local test success. Next: general PDF ingestion/OCR and source-grounded structured extraction after user review.
+
+## v0.3 checkpoint — expanded test register and status taxonomy
+User confirmed v0.2 live Cloudflare rollout and ownership import working. Requested Available, Sold, Resale, Blocked/Booked, Not for Sale. Distinct colors and labels cover both 2D and 3D, registry and CSV. The complete 83-row sample now includes source-derived plot metadata; import validates metadata without changing geometry, preserves unknown areas, and applies ownership details only. Legacy ambiguous real market statuses are retained for review, not reclassified as sales. Further PDF/OCR work is the next milestone after this checkpoint.

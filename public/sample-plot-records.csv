@@ -1,84 +1,84 @@
-site,status,owner,notes,record_basis
-1,Owned,Fictional Owner 001,"DEMO ONLY — site 01. Owned is a simulated status, not a land claim.",fictional demo
-2,Available,,"DEMO ONLY — site 02. Available is a simulated status, not a land claim.",fictional demo
-3,Owned,Fictional Owner 003,"DEMO ONLY — site 03. Owned is a simulated status, not a land claim.",fictional demo
-4,Reserved,Fictional Applicant 004,"DEMO ONLY — site 04. Reserved is a simulated status, not a land claim.",fictional demo
-5,Owned,Fictional Owner 005,"DEMO ONLY — site 05. Owned is a simulated status, not a land claim.",fictional demo
-6,Disputed,Fictional Claimant 006,"DEMO ONLY — site 06. Disputed is a simulated status, not a land claim.",fictional demo
-7,Unknown,,"DEMO ONLY — site 07. Unknown is a simulated status, not a land claim.",fictional demo
-8,Available,,"DEMO ONLY — site 08. Available is a simulated status, not a land claim.",fictional demo
-9,Owned,Fictional Owner 009,"DEMO ONLY — site 09. Owned is a simulated status, not a land claim.",fictional demo
-10,Reserved,Fictional Applicant 010,"DEMO ONLY — site 10. Reserved is a simulated status, not a land claim.",fictional demo
-11,Owned,Fictional Owner 011,"DEMO ONLY — site 11. Owned is a simulated status, not a land claim.",fictional demo
-12,Available,,"DEMO ONLY — site 12. Available is a simulated status, not a land claim.",fictional demo
-13,Owned,Fictional Owner 013,"DEMO ONLY — site 13. Owned is a simulated status, not a land claim.",fictional demo
-14,Reserved,Fictional Applicant 014,"DEMO ONLY — site 14. Reserved is a simulated status, not a land claim.",fictional demo
-15,Owned,Fictional Owner 015,"DEMO ONLY — site 15. Owned is a simulated status, not a land claim.",fictional demo
-16,Disputed,Fictional Claimant 016,"DEMO ONLY — site 16. Disputed is a simulated status, not a land claim.",fictional demo
-17,Unknown,,"DEMO ONLY — site 17. Unknown is a simulated status, not a land claim.",fictional demo
-18,Available,,"DEMO ONLY — site 18. Available is a simulated status, not a land claim.",fictional demo
-19,Owned,Fictional Owner 019,"DEMO ONLY — site 19. Owned is a simulated status, not a land claim.",fictional demo
-20,Reserved,Fictional Applicant 020,"DEMO ONLY — site 20. Reserved is a simulated status, not a land claim.",fictional demo
-21,Owned,Fictional Owner 021,"DEMO ONLY — site 21. Owned is a simulated status, not a land claim.",fictional demo
-22,Available,,"DEMO ONLY — site 22. Available is a simulated status, not a land claim.",fictional demo
-23,Owned,Fictional Owner 023,"DEMO ONLY — site 23. Owned is a simulated status, not a land claim.",fictional demo
-24,Reserved,Fictional Applicant 024,"DEMO ONLY — site 24. Reserved is a simulated status, not a land claim.",fictional demo
-25,Owned,Fictional Owner 025,"DEMO ONLY — site 25. Owned is a simulated status, not a land claim.",fictional demo
-26,Disputed,Fictional Claimant 026,"DEMO ONLY — site 26. Disputed is a simulated status, not a land claim.",fictional demo
-27,Unknown,,"DEMO ONLY — site 27. Unknown is a simulated status, not a land claim.",fictional demo
-28,Available,,"DEMO ONLY — site 28. Available is a simulated status, not a land claim.",fictional demo
-29,Owned,Fictional Owner 029,"DEMO ONLY — site 29. Owned is a simulated status, not a land claim.",fictional demo
-30,Reserved,Fictional Applicant 030,"DEMO ONLY — site 30. Reserved is a simulated status, not a land claim.",fictional demo
-31,Owned,Fictional Owner 031,"DEMO ONLY — site 31. Owned is a simulated status, not a land claim.",fictional demo
-32,Available,,"DEMO ONLY — site 32. Available is a simulated status, not a land claim.",fictional demo
-33,Owned,Fictional Owner 033,"DEMO ONLY — site 33. Owned is a simulated status, not a land claim.",fictional demo
-34,Reserved,Fictional Applicant 034,"DEMO ONLY — site 34. Reserved is a simulated status, not a land claim.",fictional demo
-35,Owned,Fictional Owner 035,"DEMO ONLY — site 35. Owned is a simulated status, not a land claim.",fictional demo
-36,Disputed,Fictional Claimant 036,"DEMO ONLY — site 36. Disputed is a simulated status, not a land claim.",fictional demo
-37,Unknown,,"DEMO ONLY — site 37. Unknown is a simulated status, not a land claim.",fictional demo
-38,Available,,"DEMO ONLY — site 38. Available is a simulated status, not a land claim.",fictional demo
-39,Owned,Fictional Owner 039,"DEMO ONLY — site 39. Owned is a simulated status, not a land claim.",fictional demo
-40,Reserved,Fictional Applicant 040,"DEMO ONLY — site 40. Reserved is a simulated status, not a land claim.",fictional demo
-41,Owned,Fictional Owner 041,"DEMO ONLY — site 41. Owned is a simulated status, not a land claim.",fictional demo
-42,Available,,"DEMO ONLY — site 42. Available is a simulated status, not a land claim.",fictional demo
-43,Owned,Fictional Owner 043,"DEMO ONLY — site 43. Owned is a simulated status, not a land claim.",fictional demo
-44,Reserved,Fictional Applicant 044,"DEMO ONLY — site 44. Reserved is a simulated status, not a land claim.",fictional demo
-45,Owned,Fictional Owner 045,"DEMO ONLY — site 45. Owned is a simulated status, not a land claim.",fictional demo
-46,Disputed,Fictional Claimant 046,"DEMO ONLY — site 46. Disputed is a simulated status, not a land claim.",fictional demo
-47,Unknown,,"DEMO ONLY — site 47. Unknown is a simulated status, not a land claim.",fictional demo
-48,Available,,"DEMO ONLY — site 48. Available is a simulated status, not a land claim.",fictional demo
-49,Owned,Fictional Owner 049,"DEMO ONLY — site 49. Owned is a simulated status, not a land claim.",fictional demo
-50,Reserved,Fictional Applicant 050,"DEMO ONLY — site 50. Reserved is a simulated status, not a land claim.",fictional demo
-51,Owned,Fictional Owner 051,"DEMO ONLY — site 51. Owned is a simulated status, not a land claim.",fictional demo
-52,Available,,"DEMO ONLY — site 52. Available is a simulated status, not a land claim.",fictional demo
-53,Owned,Fictional Owner 053,"DEMO ONLY — site 53. Owned is a simulated status, not a land claim.",fictional demo
-54,Reserved,Fictional Applicant 054,"DEMO ONLY — site 54. Reserved is a simulated status, not a land claim.",fictional demo
-55,Owned,Fictional Owner 055,"DEMO ONLY — site 55. Owned is a simulated status, not a land claim.",fictional demo
-56,Disputed,Fictional Claimant 056,"DEMO ONLY — site 56. Disputed is a simulated status, not a land claim.",fictional demo
-57,Unknown,,"DEMO ONLY — site 57. Unknown is a simulated status, not a land claim.",fictional demo
-58,Available,,"DEMO ONLY — site 58. Available is a simulated status, not a land claim.",fictional demo
-59,Owned,Fictional Owner 059,"DEMO ONLY — site 59. Owned is a simulated status, not a land claim.",fictional demo
-60,Reserved,Fictional Applicant 060,"DEMO ONLY — site 60. Reserved is a simulated status, not a land claim.",fictional demo
-61,Owned,Fictional Owner 061,"DEMO ONLY — site 61. Owned is a simulated status, not a land claim.",fictional demo
-62,Available,,"DEMO ONLY — site 62. Available is a simulated status, not a land claim.",fictional demo
-63,Owned,Fictional Owner 063,"DEMO ONLY — site 63. Owned is a simulated status, not a land claim.",fictional demo
-64,Reserved,Fictional Applicant 064,"DEMO ONLY — site 64. Reserved is a simulated status, not a land claim.",fictional demo
-65,Owned,Fictional Owner 065,"DEMO ONLY — site 65. Owned is a simulated status, not a land claim.",fictional demo
-66,Disputed,Fictional Claimant 066,"DEMO ONLY — site 66. Disputed is a simulated status, not a land claim.",fictional demo
-67,Unknown,,"DEMO ONLY — site 67. Unknown is a simulated status, not a land claim.",fictional demo
-68,Available,,"DEMO ONLY — site 68. Available is a simulated status, not a land claim.",fictional demo
-69,Owned,Fictional Owner 069,"DEMO ONLY — site 69. Owned is a simulated status, not a land claim.",fictional demo
-70,Reserved,Fictional Applicant 070,"DEMO ONLY — site 70. Reserved is a simulated status, not a land claim.",fictional demo
-71,Owned,Fictional Owner 071,"DEMO ONLY — site 71. Owned is a simulated status, not a land claim.",fictional demo
-72,Available,,"DEMO ONLY — site 72. Available is a simulated status, not a land claim.",fictional demo
-73,Owned,Fictional Owner 073,"DEMO ONLY — site 73. Owned is a simulated status, not a land claim.",fictional demo
-74,Reserved,Fictional Applicant 074,"DEMO ONLY — site 74. Reserved is a simulated status, not a land claim.",fictional demo
-75,Owned,Fictional Owner 075,"DEMO ONLY — site 75. Owned is a simulated status, not a land claim.",fictional demo
-76,Disputed,Fictional Claimant 076,"DEMO ONLY — site 76. Disputed is a simulated status, not a land claim.",fictional demo
-77,Unknown,,"DEMO ONLY — site 77. Unknown is a simulated status, not a land claim.",fictional demo
-78,Available,,"DEMO ONLY — site 78. Available is a simulated status, not a land claim.",fictional demo
-79,Owned,Fictional Owner 079,"DEMO ONLY — site 79. Owned is a simulated status, not a land claim.",fictional demo
-80,Reserved,Fictional Applicant 080,"DEMO ONLY — site 80. Reserved is a simulated status, not a land claim.",fictional demo
-81,Owned,Fictional Owner 081,"DEMO ONLY — site 81. Owned is a simulated status, not a land claim.",fictional demo
-82,Available,,"DEMO ONLY — site 82. Available is a simulated status, not a land claim.",fictional demo
-83,Owned,Fictional Owner 083,"DEMO ONLY — site 83. Owned is a simulated status, not a land claim.",fictional demo
+﻿site,block,category,area_m2,dimensions_m,frontage,geometry,polygon_local,status,owner,notes,record_basis
+1,A,Irregular,,,North,Approximate local schematic,"[[750,75],[788,74],[788,144],[750,145]]",Sold,Fictional Owner 001,"DEMO ONLY — site 01. Sold is a simulated status, not a land claim.",fictional demo
+2,A,12 × 18 m,216,12 x 18,North,Approximate local schematic,"[[788,74],[840,72],[840,142],[788,144]]",Available,,"DEMO ONLY — site 02. Available is a simulated status, not a land claim.",fictional demo
+3,A,12 × 18 m,216,12 x 18,North,Approximate local schematic,"[[840,72],[891,70],[891,141],[840,142]]",Resale,Fictional Owner 003,"DEMO ONLY — site 03. Resale is a simulated status, not a land claim.",fictional demo
+4,A,Irregular,,,North,Approximate local schematic,"[[891,70],[929,70],[929,140],[891,141]]",Blocked/Booked,Fictional Applicant 004,"DEMO ONLY — site 04. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+5,A,Irregular,,,South,Approximate local schematic,"[[896,141],[930,140],[930,191],[896,193]]",Not for Sale,,"DEMO ONLY — site 05. Not for Sale is a simulated status, not a land claim.",fictional demo
+6,A,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[858,142],[896,141],[896,193],[858,194]]",Sold,Fictional Owner 006,"DEMO ONLY — site 06. Sold is a simulated status, not a land claim.",fictional demo
+7,A,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[820,143],[858,142],[858,194],[820,195]]",Available,,"DEMO ONLY — site 07. Available is a simulated status, not a land claim.",fictional demo
+8,A,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[782,144],[820,143],[820,195],[782,196]]",Resale,Fictional Owner 008,"DEMO ONLY — site 08. Resale is a simulated status, not a land claim.",fictional demo
+9,A,Irregular,,,South,Approximate local schematic,"[[750,145],[782,144],[782,196],[750,197]]",Blocked/Booked,Fictional Applicant 009,"DEMO ONLY — site 09. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+10,B,Irregular,,,East,Approximate local schematic,"[[856,233],[932,232],[933,278],[856,279]]",Not for Sale,,"DEMO ONLY — site 10. Not for Sale is a simulated status, not a land claim.",fictional demo
+11,B,Irregular,,,East,Approximate local schematic,"[[856,279],[933,278],[934,330],[856,331]]",Sold,Fictional Owner 011,"DEMO ONLY — site 11. Sold is a simulated status, not a land claim.",fictional demo
+12,B,Irregular,,,East,Approximate local schematic,"[[856,331],[934,330],[935,382],[856,383]]",Available,,"DEMO ONLY — site 12. Available is a simulated status, not a land claim.",fictional demo
+13,B,Irregular,,,East,Approximate local schematic,"[[856,383],[935,382],[936,434],[856,435]]",Resale,Fictional Owner 013,"DEMO ONLY — site 13. Resale is a simulated status, not a land claim.",fictional demo
+14,B,Irregular,,,East,Approximate local schematic,"[[856,435],[936,434],[937,486],[856,487]]",Blocked/Booked,Fictional Applicant 014,"DEMO ONLY — site 14. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+15,B,Irregular,,,East,Approximate local schematic,"[[856,487],[937,486],[938,539],[856,540]]",Not for Sale,,"DEMO ONLY — site 15. Not for Sale is a simulated status, not a land claim.",fictional demo
+16,B,Irregular,,,East,Approximate local schematic,"[[856,540],[938,539],[939,588],[856,589]]",Sold,Fictional Owner 016,"DEMO ONLY — site 16. Sold is a simulated status, not a land claim.",fictional demo
+17,B,Irregular,,,West,Approximate local schematic,"[[791,549],[856,548],[856,589],[791,592]]",Available,,"DEMO ONLY — site 17. Available is a simulated status, not a land claim.",fictional demo
+18,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,510],[856,509],[856,548],[791,549]]",Resale,Fictional Owner 018,"DEMO ONLY — site 18. Resale is a simulated status, not a land claim.",fictional demo
+19,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,471],[856,470],[856,509],[791,510]]",Blocked/Booked,Fictional Applicant 019,"DEMO ONLY — site 19. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+20,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,432],[856,431],[856,470],[791,471]]",Not for Sale,,"DEMO ONLY — site 20. Not for Sale is a simulated status, not a land claim.",fictional demo
+21,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,393],[856,392],[856,431],[791,432]]",Sold,Fictional Owner 021,"DEMO ONLY — site 21. Sold is a simulated status, not a land claim.",fictional demo
+22,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,354],[856,353],[856,392],[791,393]]",Available,,"DEMO ONLY — site 22. Available is a simulated status, not a land claim.",fictional demo
+23,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,316],[856,315],[856,353],[791,354]]",Resale,Fictional Owner 023,"DEMO ONLY — site 23. Resale is a simulated status, not a land claim.",fictional demo
+24,B,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[791,277],[856,276],[856,315],[791,316]]",Blocked/Booked,Fictional Applicant 024,"DEMO ONLY — site 24. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+25,B,Irregular,,,West,Approximate local schematic,"[[791,235],[856,233],[856,276],[791,277]]",Not for Sale,,"DEMO ONLY — site 25. Not for Sale is a simulated status, not a land claim.",fictional demo
+26,C,Irregular,,,East,Approximate local schematic,"[[688,349],[752,334],[752,396],[688,396]]",Sold,Fictional Owner 026,"DEMO ONLY — site 26. Sold is a simulated status, not a land claim.",fictional demo
+27,C,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[688,396],[752,396],[752,435],[688,435]]",Available,,"DEMO ONLY — site 27. Available is a simulated status, not a land claim.",fictional demo
+28,C,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[688,435],[752,435],[752,474],[688,474]]",Resale,Fictional Owner 028,"DEMO ONLY — site 28. Resale is a simulated status, not a land claim.",fictional demo
+29,C,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[688,474],[752,474],[752,513],[688,513]]",Blocked/Booked,Fictional Applicant 029,"DEMO ONLY — site 29. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+30,C,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[688,513],[752,513],[752,551],[688,552]]",Not for Sale,,"DEMO ONLY — site 30. Not for Sale is a simulated status, not a land claim.",fictional demo
+31,C,Irregular,,,East,Approximate local schematic,"[[688,552],[752,551],[752,589],[688,592]]",Sold,Fictional Owner 031,"DEMO ONLY — site 31. Sold is a simulated status, not a land claim.",fictional demo
+32,C,Irregular,,,West,Approximate local schematic,"[[624,552],[688,552],[688,592],[624,593]]",Available,,"DEMO ONLY — site 32. Available is a simulated status, not a land claim.",fictional demo
+33,C,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[624,513],[688,513],[688,552],[624,552]]",Resale,Fictional Owner 033,"DEMO ONLY — site 33. Resale is a simulated status, not a land claim.",fictional demo
+34,C,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[624,474],[688,474],[688,513],[624,513]]",Blocked/Booked,Fictional Applicant 034,"DEMO ONLY — site 34. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+35,C,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[624,435],[688,435],[688,474],[624,474]]",Not for Sale,,"DEMO ONLY — site 35. Not for Sale is a simulated status, not a land claim.",fictional demo
+36,C,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[624,396],[688,396],[688,435],[624,435]]",Sold,Fictional Owner 036,"DEMO ONLY — site 36. Sold is a simulated status, not a land claim.",fictional demo
+37,C,Irregular,,,West,Approximate local schematic,"[[624,364],[688,349],[688,396],[624,396]]",Available,,"DEMO ONLY — site 37. Available is a simulated status, not a land claim.",fictional demo
+38,D,Irregular,,,East,Approximate local schematic,"[[519,391],[584,376],[584,434],[519,435]]",Resale,Fictional Owner 038,"DEMO ONLY — site 38. Resale is a simulated status, not a land claim.",fictional demo
+39,D,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[519,435],[584,434],[584,473],[519,474]]",Blocked/Booked,Fictional Applicant 039,"DEMO ONLY — site 39. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+40,D,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[519,474],[584,473],[584,512],[519,513]]",Not for Sale,,"DEMO ONLY — site 40. Not for Sale is a simulated status, not a land claim.",fictional demo
+41,D,9 × 15 m,135,9 x 15,East,Approximate local schematic,"[[519,513],[584,512],[584,550],[519,551]]",Sold,Fictional Owner 041,"DEMO ONLY — site 41. Sold is a simulated status, not a land claim.",fictional demo
+42,D,Irregular,,,East,Approximate local schematic,"[[519,551],[584,550],[584,596],[519,598]]",Available,,"DEMO ONLY — site 42. Available is a simulated status, not a land claim.",fictional demo
+43,D,Irregular,,,West,Approximate local schematic,"[[454,551],[519,551],[519,598],[454,600]]",Resale,Fictional Owner 043,"DEMO ONLY — site 43. Resale is a simulated status, not a land claim.",fictional demo
+44,D,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[454,513],[519,513],[519,551],[454,551]]",Blocked/Booked,Fictional Applicant 044,"DEMO ONLY — site 44. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+45,D,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[454,474],[519,474],[519,513],[454,513]]",Not for Sale,,"DEMO ONLY — site 45. Not for Sale is a simulated status, not a land claim.",fictional demo
+46,D,9 × 15 m,135,9 x 15,West,Approximate local schematic,"[[454,435],[519,435],[519,474],[454,474]]",Sold,Fictional Owner 046,"DEMO ONLY — site 46. Sold is a simulated status, not a land claim.",fictional demo
+47,D,Irregular,,,West,Approximate local schematic,"[[454,407],[519,391],[519,435],[454,435]]",Available,,"DEMO ONLY — site 47. Available is a simulated status, not a land claim.",fictional demo
+48,E,Irregular,,,East,Approximate local schematic,"[[364,421],[415,414],[415,474],[364,475]]",Resale,Fictional Owner 048,"DEMO ONLY — site 48. Resale is a simulated status, not a land claim.",fictional demo
+49,E,9 × 12 m,108,9 x 12,East,Approximate local schematic,"[[364,475],[415,474],[415,515],[364,516]]",Blocked/Booked,Fictional Applicant 049,"DEMO ONLY — site 49. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+50,E,9 × 12 m,108,9 x 12,East,Approximate local schematic,"[[364,516],[415,515],[415,558],[364,559]]",Not for Sale,,"DEMO ONLY — site 50. Not for Sale is a simulated status, not a land claim.",fictional demo
+51,E,Irregular,,,East,Approximate local schematic,"[[364,559],[415,558],[415,602],[364,605]]",Sold,Fictional Owner 051,"DEMO ONLY — site 51. Sold is a simulated status, not a land claim.",fictional demo
+52,E,Irregular,,,West,Approximate local schematic,"[[305,565],[364,559],[364,605],[321,606]]",Available,,"DEMO ONLY — site 52. Available is a simulated status, not a land claim.",fictional demo
+53,E,Irregular,,,West,Approximate local schematic,"[[289,526],[364,516],[364,559],[305,565]]",Resale,Fictional Owner 053,"DEMO ONLY — site 53. Resale is a simulated status, not a land claim.",fictional demo
+54,E,Irregular,,,West,Approximate local schematic,"[[272,485],[364,475],[364,516],[289,526]]",Blocked/Booked,Fictional Applicant 054,"DEMO ONLY — site 54. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+55,E,Irregular,,,West,Approximate local schematic,"[[252,449],[364,421],[364,475],[272,485]]",Not for Sale,,"DEMO ONLY — site 55. Not for Sale is a simulated status, not a land claim.",fictional demo
+56,F,Irregular,,,North,Approximate local schematic,"[[330,647.0],[392,644.9],[392,697.0],[346,699.0]]",Sold,Fictional Owner 056,"DEMO ONLY — site 56. Sold is a simulated status, not a land claim.",fictional demo
+57,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[392,644.9],[432,643.5],[432,695.7],[392,697.0]]",Available,,"DEMO ONLY — site 57. Available is a simulated status, not a land claim.",fictional demo
+58,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[432,643.5],[471,642.2],[471,694.4],[432,695.7]]",Resale,Fictional Owner 058,"DEMO ONLY — site 58. Resale is a simulated status, not a land claim.",fictional demo
+59,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[471,642.2],[509,640.9],[509,693.2],[471,694.4]]",Blocked/Booked,Fictional Applicant 059,"DEMO ONLY — site 59. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+60,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[509,640.9],[547,639.6],[547,691.9],[509,693.2]]",Not for Sale,,"DEMO ONLY — site 60. Not for Sale is a simulated status, not a land claim.",fictional demo
+61,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[547,639.6],[585,638.2],[585,690.7],[547,691.9]]",Sold,Fictional Owner 061,"DEMO ONLY — site 61. Sold is a simulated status, not a land claim.",fictional demo
+62,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[585,638.2],[624,636.9],[624,689.4],[585,690.7]]",Available,,"DEMO ONLY — site 62. Available is a simulated status, not a land claim.",fictional demo
+63,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[624,636.9],[662,635.6],[662,688.2],[624,689.4]]",Resale,Fictional Owner 063,"DEMO ONLY — site 63. Resale is a simulated status, not a land claim.",fictional demo
+64,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[662,635.6],[701,634.3],[701,686.9],[662,688.2]]",Blocked/Booked,Fictional Applicant 064,"DEMO ONLY — site 64. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+65,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[701,634.3],[739,633.0],[739,685.6],[701,686.9]]",Not for Sale,,"DEMO ONLY — site 65. Not for Sale is a simulated status, not a land claim.",fictional demo
+66,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[739,633.0],[777,631.7],[777,684.4],[739,685.6]]",Sold,Fictional Owner 066,"DEMO ONLY — site 66. Sold is a simulated status, not a land claim.",fictional demo
+67,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[777,631.7],[816,630.3],[816,683.1],[777,684.4]]",Available,,"DEMO ONLY — site 67. Available is a simulated status, not a land claim.",fictional demo
+68,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[816,630.3],[854,629.0],[854,681.9],[816,683.1]]",Resale,Fictional Owner 068,"DEMO ONLY — site 68. Resale is a simulated status, not a land claim.",fictional demo
+69,F,9 × 12 m,108,9 x 12,North,Approximate local schematic,"[[854,629.0],[893,627.7],[893,680.6],[854,681.9]]",Blocked/Booked,Fictional Applicant 069,"DEMO ONLY — site 69. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+70,F,Irregular,,,North,Approximate local schematic,"[[893,627.7],[942,626.0],[942,679.0],[893,680.6]]",Not for Sale,,"DEMO ONLY — site 70. Not for Sale is a simulated status, not a land claim.",fictional demo
+71,F,Irregular,,,South,Approximate local schematic,"[[904,681],[943,680],[943,731],[904,732]]",Sold,Fictional Owner 071,"DEMO ONLY — site 71. Sold is a simulated status, not a land claim.",fictional demo
+72,F,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[867,682],[904,681],[904,732],[867,733]]",Available,,"DEMO ONLY — site 72. Available is a simulated status, not a land claim.",fictional demo
+73,F,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[830,683],[867,682],[867,733],[830,733]]",Resale,Fictional Owner 073,"DEMO ONLY — site 73. Resale is a simulated status, not a land claim.",fictional demo
+74,F,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[793,684],[830,683],[830,733],[793,734]]",Blocked/Booked,Fictional Applicant 074,"DEMO ONLY — site 74. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+75,F,Irregular,,,South,Approximate local schematic,"[[757,685],[793,684],[793,734],[757,735]]",Not for Sale,,"DEMO ONLY — site 75. Not for Sale is a simulated status, not a land claim.",fictional demo
+76,G,Irregular,,,North,Approximate local schematic,"[[758,776],[802,775],[802,838],[758,839]]",Sold,Fictional Owner 076,"DEMO ONLY — site 76. Sold is a simulated status, not a land claim.",fictional demo
+77,G,9 × 15 m,135,9 x 15,North,Approximate local schematic,"[[802,775],[850,773],[850,837],[802,838]]",Available,,"DEMO ONLY — site 77. Available is a simulated status, not a land claim.",fictional demo
+78,G,9 × 15 m,135,9 x 15,North,Approximate local schematic,"[[850,773],[897,771],[897,836],[850,837]]",Resale,Fictional Owner 078,"DEMO ONLY — site 78. Resale is a simulated status, not a land claim.",fictional demo
+79,G,Irregular,,,North,Approximate local schematic,"[[897,771],[947,769],[947,834],[897,836]]",Blocked/Booked,Fictional Applicant 079,"DEMO ONLY — site 79. Blocked/Booked is a simulated status, not a land claim.",fictional demo
+80,G,Irregular,,,South,Approximate local schematic,"[[897,836],[948,834],[948,886],[897,887]]",Not for Sale,,"DEMO ONLY — site 80. Not for Sale is a simulated status, not a land claim.",fictional demo
+81,G,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[850,837],[897,836],[897,887],[850,888]]",Sold,Fictional Owner 081,"DEMO ONLY — site 81. Sold is a simulated status, not a land claim.",fictional demo
+82,G,9 × 12 m,108,9 x 12,South,Approximate local schematic,"[[802,838],[850,837],[850,888],[802,890]]",Available,,"DEMO ONLY — site 82. Available is a simulated status, not a land claim.",fictional demo
+83,G,Irregular,,,South,Approximate local schematic,"[[758,839],[802,838],[802,890],[758,892]]",Resale,Fictional Owner 083,"DEMO ONLY — site 83. Resale is a simulated status, not a land claim.",fictional demo
