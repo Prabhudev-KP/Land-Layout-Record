@@ -12,7 +12,7 @@ export type LandDataset = {
 }
 export const statuses=['Unknown','Available','Owned','Reserved','Disputed'] as const;
 export type Status=typeof statuses[number];
-export type PlotRecord={status:Status;owner:string;notes:string;updatedAt:string;synthetic:boolean};
+export type PlotRecord={status:Status;owner:string;notes:string;updatedAt:string;synthetic:boolean;sourceFile?:string};
 export type Records=Record<number,PlotRecord>;
 export const statusColors:Record<Status,string>={Unknown:'#8b98a6',Available:'#45c59b',Owned:'#4299eb',Reserved:'#f6c66d',Disputed:'#eb827e'};
 export const landColors:Record<string,string>={plot:'#dabe74',road:'#334459',park:'#548e6d',civic:'#c18ba5',kharab:'#778396',water:'#61a8db'};

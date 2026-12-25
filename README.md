@@ -34,3 +34,7 @@ npm run test:e2e
 ```
 
 See [project state](docs/PROJECT_STATE.md) and [technical architecture](docs/ARCHITECTURE.md). These docs are the handoff for future ChatGPT/Codex sessions. GitHub is the canonical code source; Notion is the project knowledge and checkpoint tracker.
+
+## Ownership register (v0.2)
+
+In Plot registry, download the separate sample CSV or select **Load sample register**. Alternatively use **Import plot records** and upload the edited CSV. Review the matched-site count and overwrite count, then Apply import. It matches by numeric site ID in the current layout; unknown or duplicated sites and invalid statuses reject the entire import. No surveyed dimensions or map geometry change. Turn Owners on to show claimant names, notes and source filename. The sample contains 83 fictional records and is not evidence of title, availability or disputes. Records are stored locally per layout, not shared with other browsers. Supported CSV columns: site, status, owner, notes, record_basis (fictional demo or user supplied / unverified). CSV is Excel-compatible, not native XLSX or PDF.

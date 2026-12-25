@@ -19,3 +19,29 @@ test('structured import, unknown statuses and invalid-data rejection',async({pag
  await page.locator('input[type=file]').nth(0).setInputFiles({name:'test.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(raw))});await expect(page.getByRole('heading',{name:'Imported test layout'})).toBeVisible();await expect(page.locator('.plot-group')).toHaveCount(83);await page.getByRole('button',{name:'Plot registry',exact:true}).click();await expect(page.getByRole('button',{name:'Unknown 83'})).toBeVisible();
  raw.landUse[0].area=0;await page.locator('input[type=file]').nth(0).setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(raw))});await expect(page.getByRole('status')).toContainText('Inconsistent land totals');
 });
+
+test('ownership document upload maps all 83 sites, preserves geometry, supports privacy and reload', async({page})=>{
+ await page.goto('/');
+ await page.getByRole('button',{name:'Plot registry',exact:true}).click();
+ await page.getByRole('button',{name:'Load sample register'}).click();
+ await expect(page.getByRole('dialog',{name:'Confirm plot record import'})).toContainText('83 / 83');
+ await page.getByRole('button',{name:'Cancel',exact:true}).click();
+ await page.getByLabel('Ownership CSV').setInputFiles('public/sample-plot-records.csv');
+ await expect(page.getByRole('dialog',{name:'Confirm plot record import'})).toContainText('83 / 83');
+ await page.getByRole('button',{name:'Apply import'}).click();
+ await expect(page.locator('.plot-group')).toHaveCount(83);
+ await expect(page.getByRole('heading',{name:'Site 1',exact:true})).toBeVisible();
+ await expect(page.getByText('Imported CSV',{exact:true})).toBeVisible();
+ await expect(page.getByPlaceholder('No owner recorded')).toHaveCount(0);
+ await page.getByRole('button',{name:'Owners off'}).click();
+ await expect(page.getByPlaceholder('No owner recorded')).toHaveValue('Fictional Owner 001');
+ await expect(page.getByText('sample-plot-records.csv',{exact:true})).toBeVisible();
+ await page.reload();
+ await page.getByRole('button',{name:'Land layout',exact:true}).click();
+ await page.getByRole('button',{name:/^Site 1,/}).focus(); await page.keyboard.press('Enter');
+ await page.getByRole('button',{name:'Owners off'}).click();
+ await expect(page.getByPlaceholder('No owner recorded')).toHaveValue('Fictional Owner 001');
+ await page.getByLabel('Ownership CSV').setInputFiles({name:'bad.csv',mimeType:'text/csv',buffer:Buffer.from('site,status\n1,Owned\n1,Available')});
+ await expect(page.getByRole('status')).toContainText('more than once');
+ await expect(page.getByPlaceholder('No owner recorded')).toHaveValue('Fictional Owner 001');
+});

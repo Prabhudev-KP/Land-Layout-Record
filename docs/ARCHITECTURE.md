@@ -25,3 +25,6 @@ Next.js/React/TypeScript static export; Three.js Earth and extruded local geomet
 ## Next phase (not implemented)
 
 PDF text extraction/OCR, source page citations, rule-based table parsing, digitization candidate review, validated JSON generation, optional RAG/AI reports triggered by the user, ownership spreadsheet import. Add Postgres/PostGIS with auth and access control then reliable georeferencing when survey control points are provided. Use actual source data only in private storage.
+
+### v0.2 ownership register
+CSV is parsed independently of the layout JSON, validated against active plot IDs, reviewed and explicitly applied to matching records only. Record basis and source filename stay with the local record. Existing unmatched sites remain unchanged. User-supplied claims are unverified; demo status is explicitly fictional. Browser storage is local, not shared.

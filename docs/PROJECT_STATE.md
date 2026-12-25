@@ -18,3 +18,6 @@ Data checks and production compilation verified locally. Browser test result is 
 ## Resume instruction
 
 Before modifying, read this file and `ARCHITECTURE.md`; inspect git status, run test/lint/build, then read current Notion task tracker. Changes belong in the repository, private documents do not. Update status only with evidence. Do not overwrite a user's local records during dataset refresh. Work in small validated commits.
+
+## v0.2 checkpoint — plot register import
+User confirmed original version deployed on Cloudflare Workers. The separate sample CSV covers all 83 sites; local CSV parsing, preview/confirmation, merge by site ID, imported provenance, status colors, ownership visibility, and local persistence implemented. Reject duplicates/foreign IDs/invalid status without altering records. Only fictional sample is public. Actual Cloudflare release status is separate from local test success. Next: general PDF ingestion/OCR and source-grounded structured extraction after user review.

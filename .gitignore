@@ -13,3 +13,5 @@ data/private/
 test-results/
 playwright-report/
 .DS_Store
+
+!public/sample-plot-records.csv
